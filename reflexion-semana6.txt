@@ -1,0 +1,9 @@
+Es importante que las plataformas tecnológicas puedan recibir reportes de los ciudadanos de forma estructurada porque así la información llega más clara y ordenada.
+Cuando los datos están bien organizados, las entidades pueden entender mejor qué problema se está presentando.
+Esto permite responder más rápido a situaciones como daños, quejas, emergencias o solicitudes de la comunidad.
+Además, ayuda a evitar confusiones, porque cada reporte incluye datos específicos como tipo, descripción, fecha o ubicación.
+También facilita guardar la información en bases de datos para consultarla después.
+Con estos reportes, las instituciones pueden analizar cuáles son los problemas más frecuentes.
+De esta manera, se pueden tomar mejores decisiones para beneficiar a la ciudadanía.
+La información estructurada también mejora la comunicación entre las personas y las entidades responsables.
+Por eso, recibir datos organizados fortalece la participación ciudadana y mejora la atención a la comunidad.
